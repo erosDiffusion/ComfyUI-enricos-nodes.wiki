@@ -8,7 +8,7 @@ To ask for feature or just showcase your work... visit [discussions](https://git
 ## Sample Use Cases
 
 ### Magazine Workflow
-[click here to download - v3.1 Magazine cover flow ](https://github.com/user-attachments/files/17116104/magazine.cover.flow.-.2.json)
+[v3.1 Magazine cover - workflow download](https://github.com/user-attachments/files/17116104/magazine.cover.flow.-.2.json)
 In this workflow there is an advanced usage of the compositor. Actually we have two compositors!.
 First we run a compositior against an open pose. We set the scene render and with some luck we find a scene we like.
 We also use ip adapter to influence the content and dress with something we like.
