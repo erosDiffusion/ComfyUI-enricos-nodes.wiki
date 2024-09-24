@@ -8,9 +8,17 @@ To ask for feature or just showcase your work... visit [discussions](https://git
 ## Sample Use Cases
 
 ### Magazine Workflow
-[v3.1 Magazine cover flow](https://github.com/user-attachments/files/17116104/magazine.cover.flow.-.2.json)
+[click here to download - v3.1 Magazine cover flow ](https://github.com/user-attachments/files/17116104/magazine.cover.flow.-.2.json)
+In this workflow there is an advanced usage of the compositor. Actually we have two compositors!.
+First we run a compositior against an open pose. We set the scene render and with some luck we find a scene we like.
+We also use ip adapter to influence the content and dress with something we like.
+Then, as we want to composite some graphics or other elements on top we do some masking and lay out our model on top of our logo and background in another compositor. You might need to use the tools to align stuff (the tool is experimental so when you move out if the selection disappears - we do when saving - just re-select and center. sometimes it does not center but...
+Additionally we put some other elements like other logos We do another run of low denoising to blend items together.
+
+the quality of the final image depends on many factors...this is just an example.
 
 
 ![ComfyUI_01807_](https://github.com/user-attachments/assets/a741919c-d5d7-4046-93c4-4da4298f22c3)
 
+the workflow (use the link above to download)
 ![v3 1-magazine-2](https://github.com/user-attachments/assets/3a1e8ee2-e5eb-4d8f-a7db-f81165c4a30d)
