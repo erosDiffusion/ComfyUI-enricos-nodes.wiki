@@ -24,10 +24,10 @@ the workflow (use the link above to download)
 ![v3 1-magazine-2](https://github.com/user-attachments/assets/3a1e8ee2-e5eb-4d8f-a7db-f81165c4a30d)
 
 
-##
-Media Coverage
+## Other Media/Internet Coverage
 
-If you covered my node, let me know!  I will add links here! :
+If you covered my node, did demo, workflow or just discussed it: let me know!
+I will add links here!:
 
 - https://www.youtube.com/watch?v=bKh-oqMMFZI 
 - https://www.reddit.com/r/comfyui/comments/1flr0z0/blend_8_images_into_one_with_perfect_lighting/
