@@ -1,4 +1,6 @@
-Welcome to the Compositor wiki!
+# Welcome to **the Compositor Wiki**!
+
+
 
 The idea is to make some cool wiki for the node with tips tricks and video on how to use a feature.  
 To ask for feature or just showcase your work... visit [discussions](https://github.com/erosDiffusion/ComfyUI-enricos-nodes/discussions)
@@ -24,10 +26,9 @@ the workflow (use the link above to download)
 ![v3 1-magazine-2](https://github.com/user-attachments/assets/3a1e8ee2-e5eb-4d8f-a7db-f81165c4a30d)
 
 ### Aviator Loop issues
-like an aviator flying his plane, compositor can go in a loop (and it's not what you want). But... why ?
-this workflow explains it: run it then just change the seed from global to use a random one.
-hint: the workflow stops the flow on change, if you re-render due seed change the workflow will re-enqueue a flow that needs to be re-executed on the left.
-
+like an aviator flying his plane, compositor can go in a loop (and it's not what you want). But... why ?  
+This workflow explains it: run it then just change the seed from global to use a random one.  
+hint: the workflow stops the flow on config change, when you continue by re-enqueuing, due to seed change, comfy will see it as it needs to re-render what's changed (which is all that's on the left of compositor!) and you have your loop as compositor will stop and then re-enqueues... to avoid it. use fixed values on the left or change them only when needed.
 
 [v3.1 aviator loop issue - worfklow download](https://github.com/user-attachments/files/17116793/v3.1-0.0.1.aviator.loop.issue.json)
 ![image](https://github.com/user-attachments/assets/aaaf75fd-bb53-4dfe-bca3-854523edaa23)
