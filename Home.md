@@ -23,6 +23,19 @@ the quality of the final image depends on many factors...this is just an example
 the workflow (use the link above to download)
 ![v3 1-magazine-2](https://github.com/user-attachments/assets/3a1e8ee2-e5eb-4d8f-a7db-f81165c4a30d)
 
+### Aviator Loop issues
+like an aviator flying his plane, compositor can go in a loop (and it's not what you want). But... why ?
+this workflow explains it: run it then just change the seed from global to use a random one.
+hint: the workflow stops the flow on change, if you re-render due seed change the workflow will re-enqueue a flow that needs to be re-executed on the left.
+
+
+[v3.1 aviator loop issue - worfklow download](https://github.com/user-attachments/files/17116793/v3.1-0.0.1.aviator.loop.issue.json)
+![image](https://github.com/user-attachments/assets/aaaf75fd-bb53-4dfe-bca3-854523edaa23)
+
+
+![v3 1 loop issue - workflow download](https://github.com/user-attachments/assets/b5d16298-91b3-44ec-8b68-bae53470a106)
+
+
 
 ## Other Media/Internet Coverage
 
