@@ -5,10 +5,12 @@ To ask for feature or just showcase your work... visit [discussions](https://git
 
 ![v3_at_the_beach_2](https://github.com/user-attachments/assets/02d306ab-ce99-4b75-80fa-54e48b683e96)
 
+## Sample Use Cases
 
-
-Sample use case - Magazine Workflow
+### Magazine Workflow
 [v3.1 Magazine cover flow](https://github.com/user-attachments/files/17116104/magazine.cover.flow.-.2.json)
 
 
 ![ComfyUI_01807_](https://github.com/user-attachments/assets/a741919c-d5d7-4046-93c4-4da4298f22c3)
+
+![v3 1-magazine-2](https://github.com/user-attachments/assets/3a1e8ee2-e5eb-4d8f-a7db-f81165c4a30d)
